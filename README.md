@@ -1,8 +1,14 @@
 # 🤖 Artificial Intelligence Laboratory
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Artificial%20Intelligence-Laboratory-blueviolet?style=for-the-badge](https://img.shields.io/badge/Artificial%20Intelligence-Laboratory-blueviolet?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Programming-Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Programming-Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Repository-Academic%20Work-success?style=for-the-badge](https://img.shields.io/badge/Repository-Academic%20Work-success?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-Laboratory-blueviolet?style=for-the-badge" alt="Artificial Intelligence Laboratory" />
+  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Platform-GitHub-black?style=for-the-badge&logo=github" alt="GitHub" />
+</p>
 
-\<p align="center">   \<b>Exploring Artificial Intelligence Through Practical Implementation\</b> \</p>
+<p align="center">
+  <b>Exploring Artificial Intelligence Through Practical Implementation</b>
+</p>
 
 ---
 
@@ -10,11 +16,11 @@
 
 Welcome to my **Artificial Intelligence Laboratory** repository!
 
-This repository contains the practical experiments performed as part of my Artificial Intelligence Laboratory coursework.
+This repository contains practical experiments performed as part of my Artificial Intelligence Laboratory coursework.
 
-It is designed to document the implementation of Artificial Intelligence concepts, algorithms and problem-solving techniques using Python.
+It focuses on implementing Artificial Intelligence concepts, algorithms and problem-solving techniques using Python.
 
-The repository serves as a structured collection of practical programs, experiment documentation and execution results.
+Each experiment is organised with its problem statement, source code and execution output for easy reference and learning.
 
 ---
 
@@ -30,20 +36,25 @@ The repository serves as a structured collection of practical programs, experime
 
 ## 🛠️ Technologies & Tools
 
-\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Jupyter-FA0F00?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-FA0F00?style=flat-square\&logo=jupyter\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square\&logo=googlecolab\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Jupyter-FA0F00?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
-| Technology       | Purpose                                   |
-| :--------------- | :---------------------------------------- |
-| Python           | Programming and implementation            |
-| Jupyter Notebook | Interactive coding                        |
-| Google Colab     | Cloud-based execution                     |
-| Git & GitHub     | Version control and repository management |
+| Technology | Purpose |
+|:---|:---|
+| Python | Programming and implementation |
+| Jupyter Notebook | Interactive coding |
+| Google Colab | Cloud-based execution |
+| Git & GitHub | Version control and repository management |
 
 ---
 
 ## 📂 Repository Structure
 
-Each practical experiment is maintained in a separate directory for better organisation and accessibility.
+Each practical experiment is maintained in a separate directory for better organisation.
 
 ```text
 Artificial-Intelligence-Lab/
@@ -72,23 +83,21 @@ Artificial-Intelligence-Lab/
 └── .gitignore
 ```
 
-*The same structure is followed for the remaining experiments.*
+*The same structure will be followed for the remaining experiments.*
 
 ---
 
 ## 🧪 Practical Experiments
 
-The following section provides an overview of the laboratory experiments.
-
-| Experiment | Title         | Status |
-| :--------: | :------------ | :----: |
-|     01     | Experiment 01 |   🔄   |
-|     02     | Experiment 02 |   🔄   |
-|     03     | Experiment 03 |   🔄   |
-|     04     | Experiment 04 |   🔄   |
-|     05     | Experiment 05 |   🔄   |
-|     06     | Experiment 06 |   🔄   |
-|     07     | Experiment 07 |   🔄   |
+| Experiment | Title | Status |
+|:---:|:---|:---:|
+| 01 | Experiment 01 | 🔄 |
+| 02 | Experiment 02 | 🔄 |
+| 03 | Experiment 03 | 🔄 |
+| 04 | Experiment 04 | 🔄 |
+| 05 | Experiment 05 | 🔄 |
+| 06 | Experiment 06 | 🔄 |
+| 07 | Experiment 07 | 🔄 |
 
 *Experiment titles will be updated according to the official laboratory syllabus.*
 
@@ -114,8 +123,8 @@ Artificial Intelligence and Data Science Student
 
 ---
 
-\<p align="center">
-&#x20; \<b>⭐ Learn • Explore • Implement • Innovate\</b>
-&#x20; \<br/>
-&#x20; \<sub>Artificial Intelligence Laboratory | Academic Practical Repository\</sub>
-\</p>
+<p align="center">
+  <b>⭐ Learn • Explore • Implement • Innovate</b>
+  <br/>
+  <sub>Artificial Intelligence Laboratory | Academic Practical Repository</sub>
+</p>
